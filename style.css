@@ -111,3 +111,10 @@ input[type="file"]{padding:10px}
 .services .cards article.building-card .ico {
     color: #fff;
 }
+
+/* --- Added Dec 2026: Facebook + TikTok links --- */
+.social{display:flex;gap:10px;flex-wrap:wrap}
+.social a{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid rgba(255,255,255,.45);border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:13px}
+.social a:hover{background:#fff;color:var(--green)}
+.social svg{flex:none}
+.details a{color:var(--green2)}
