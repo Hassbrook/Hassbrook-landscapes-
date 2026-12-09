@@ -60,3 +60,54 @@ input[type="file"]{padding:10px}
   .sticky-call a:last-child{background:#fff;color:var(--green)}
   body{padding-bottom:52px}
 }
+
+/* --- Added Dec 2026: project tile credit link --- */
+.tile-credit{display:block;margin-top:6px;font-size:11px;letter-spacing:.02em;opacity:.9}
+.tile-credit a{color:#fff;text-decoration:underline}
+.projects .note a{color:var(--green2);font-weight:700}
+
+/* --- Added Dec 2026: photo cards for lawns + garden buildings, same style as patio card --- */
+.services .cards article.lawn-card,
+.services .cards article.building-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+}
+.services .cards article.lawn-card {
+    background-image:
+        linear-gradient(rgba(10, 25, 18, 0.65), rgba(10, 25, 18, 0.80)),
+        url("/Turflawn.jpg");
+}
+.services .cards article.building-card {
+    background-image:
+        linear-gradient(rgba(10, 25, 18, 0.65), rgba(10, 25, 18, 0.80)),
+        url("/Summerhouse.jpg");
+}
+.services .cards article.lawn-card > *,
+.services .cards article.building-card > * {
+    position: relative;
+    z-index: 2;
+}
+.services .cards article.lawn-card h3,
+.services .cards article.building-card h3 {
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+.services .cards article.lawn-card p,
+.services .cards article.building-card p {
+    color: #fff;
+    line-height: 1.6;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+.services .cards article.lawn-card span,
+.services .cards article.lawn-card .ico,
+.services .cards article.building-card span,
+.services .cards article.building-card .ico {
+    color: #fff;
+}
